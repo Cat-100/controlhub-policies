@@ -4,7 +4,7 @@
 
 This Privacy Notice for Prolific Power (PTY) LTD (“we”, “us”, or “our”), describes how and why we might access, collect, store, use, and/or share (“process”) your personal information when you use our services (“Services”), including when you:
 
-- Visit our website at `controlhub.shop`, or any website of ours that links to this Privacy Notice
+- Visit our website at [controlhub.shop](https://controlhub.shop), or any website of ours that links to this Privacy Notice
 - Engage with us in other related ways, including any sales, marketing, or events
 
 If you have any questions or concerns, please contact us at: [support@controlhub.shop](mailto:support@controlhub.shop)
