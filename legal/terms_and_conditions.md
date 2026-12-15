@@ -1,6 +1,6 @@
 # Terms and Conditions
 
-**Last updated:** 26 May 2026
+**Last updated:** 15 Dec 2026
 
 # Agreement to Our Legal Terms
 
@@ -14,7 +14,7 @@ We provide an e-commerce platform to buy automation and engineering goods.
 
 You can contact us by:
 
-- **Phone:** +27 071 684 8527
+- **Phone:** +27 64 968 7934
 - **Email:** [support@controlhub.shop](mailto:support@controlhub.shop)
 - **Address:** 220 Upper Seaview Road, Chelsea, Port Elizabeth, 6070
 
